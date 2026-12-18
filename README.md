@@ -57,4 +57,4 @@ npm test
 ```
 
 ## Known Issues
-- (Add here anything that is not fully working yet.)
+- None at the moment. Tested locally: register, login, and full CRUD for applications.
